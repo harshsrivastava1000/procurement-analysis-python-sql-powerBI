@@ -1,10 +1,10 @@
-# 📦 Procurement Analysis | Supplier, Pricing & Inventory Insights
+# Procurement Analysis | Supplier, Pricing & Inventory Insights
 
 _Analyzing procurement data to understand supplier contribution, pricing efficiency, and inventory behavior to support cost optimization and operational decisions using Python, SQL, and data visualization tools._
 
 ---
 
-## 📑 Table of Contents
+## Table of Contents
 - <a href="#overview">Overview</a>  
 - <a href="#business-problem">Business Problem</a>  
 - <a href="#dataset">Dataset</a>  
@@ -32,10 +32,11 @@ This project analyzes procurement and supply chain data to uncover patterns in s
 
 Inefficient procurement strategies and over-dependence on a few suppliers can lead to increased costs, inventory inefficiencies, and supply chain risks. This project aims to:
 
-- Identify supplier contribution and dependency  
-- Analyze pricing and profit margins  
-- Evaluate inventory turnover and unsold stock  
-- Support cost optimization and procurement decisions  
+- Top Vendors by Sales & Purchase Contribution  
+- Profit Margin Comparison: High vs. Low-Performing Vendors
+- Impact of Bulk Purchasing on Cost Savings
+- Identifying Vendors with Low Inventory Turnover
+- Brands for Promotional or Pricing Adjustments
 
 ---
 
@@ -66,13 +67,13 @@ The dataset includes:
 
 <h2><a class="anchor" id="project-structure"></a>Project Structure</h2>
 
-procurement-analysis/
-│── data/
-│── notebooks/Exploratory Data Analysis.ipynb
-│── notebooks/Vendor Performance Analysis.ipynb
-│── images/
-│── ProcurementAnalysisReport.docx
-│── README.md
+- procurement-analysis/
+- data/
+- notebooks/Exploratory Data Analysis.ipynb
+- notebooks/Vendor Performance Analysis.ipynb
+- images/
+- ProcurementAnalysisReport.docx
+- README.md
 
 ---
 
@@ -115,9 +116,8 @@ procurement-analysis/
 <h2><a class="anchor" id="hypothesis"></a>Hypothesis</h2>
 
 1. Bulk purchasing reduces unit cost significantly  
-2. High dependency on a few suppliers introduces risk  
-3. Higher prices may negatively impact profit margins  
-4. Inventory turnover is directly linked to sales efficiency  
+2. Procurement is highly concentrated among a few vendors  
+3. Inventory turnover is directly linked to sales efficiency  
 
 ---
 
@@ -160,10 +160,10 @@ pip install pandas numpy matplotlib seaborn scipy
 
 <h2><a class="anchor" id="final-recommendations"></a>Final Recommendations</h2>
 
-- Adjust pricing for low-sales, high-margin products.
-- Diversify suppliers to reduce dependency risks.
-- Use bulk purchasing to lower unit costs.
-- Manage slow-moving inventory efficiently.
+- Optimize pricing for low-sales, high-margin brands
+- Diversify vendors to reduce dependency risk
+- Use bulk purchasing to lower costs
+- Clear or reduce slow-moving inventory
 - Improve marketing for low-performing suppliers.
 - Enhance profitability and operational efficiency. 
 
@@ -174,3 +174,4 @@ pip install pandas numpy matplotlib seaborn scipy
 **Harsh Srivastava**  
 - Data Analyst  
 - GitHub: https://github.com/harshsrivastava1000  
+- Linkedin: https://linkedin.com/in/harshsrivastava993 
